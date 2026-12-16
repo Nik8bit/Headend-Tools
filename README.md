@@ -7,7 +7,7 @@ Tools Created For Digital Headends
 All in one app for managing all the datas in Digital Headend.
 
 # 2)📡 OTA Sender
-<img width="332" height="406" alt="image" src="https://github.com/user-attachments/assets/8b1b590a-9dad-47fe-a20c-9a9422b9550e" />
+<img width="1127" height="822" alt="image" src="https://github.com/user-attachments/assets/415ab886-5b6c-48d0-ae32-fc4f6a7f78d7" />
 <br>
 A lightweight, efficient tool designed to streamline **Over-The-Air (OTA)** firmware updates for STBs.
 
@@ -21,7 +21,7 @@ App for monitoring 4 channels over network supporting Recoding feature with cust
 <br>
 Tool to Reconcile Active VC from Gospell CAS and Ezybill SMS
 
-# 4)📡 Recontool
+# 4)📡 Elec Tool
 <img width="541" height="227" alt="image" src="https://github.com/user-attachments/assets/34e30976-f9aa-4491-a096-e9017b1d12ed" />
 <br>
 Tool to Update Election data in Realtime over Network
